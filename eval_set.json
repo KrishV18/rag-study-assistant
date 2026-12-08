@@ -1,0 +1,964 @@
+[
+    {
+        "id": 1,
+        "question": "What is a deadlock?",
+        "category": "definition",
+        "answerable": true,
+        "gold_pages": [
+            45
+        ],
+        "reference_answer": "A set of processes is in a deadlock state if each process in the set is waiting for an event or resource that can only be caused or released by another process in the set, so none of the processes can run, release resources, or be awakened.",
+        "key_facts": [
+            [
+                "waiting for an event",
+                "waiting for a resource"
+            ],
+            [
+                "another process in the set",
+                "released only by a deadlock process"
+            ],
+            [
+                "none of the processes can run"
+            ]
+        ]
+    },
+    {
+        "id": 2,
+        "question": "What is a system call in an operating system?",
+        "category": "definition",
+        "answerable": true,
+        "gold_pages": [
+            8
+        ],
+        "reference_answer": "System calls provide an interface between a process and the operating system, allowing user-level processes to request services from the OS (such as I/O, process control, or file management) that the process is not allowed to perform directly.",
+        "key_facts": [
+            [
+                "interface between the process and the operating system",
+                "interface between a process and the operating system"
+            ],
+            [
+                "request some services",
+                "request services"
+            ]
+        ]
+    },
+    {
+        "id": 3,
+        "question": "What is graceful degradation and what is a fault-tolerant system?",
+        "category": "definition",
+        "answerable": true,
+        "gold_pages": [
+            6
+        ],
+        "reference_answer": "Graceful degradation is the ability of a multiprocessor system to continue providing service proportional to the level of surviving hardware when one processor fails. Systems designed for graceful degradation are called fault tolerant.",
+        "key_facts": [
+            [
+                "surviving hardware"
+            ],
+            [
+                "graceful degradation"
+            ],
+            [
+                "fault tolerant",
+                "fault-tolerant"
+            ]
+        ]
+    },
+    {
+        "id": 4,
+        "question": "What is the convoy effect in FCFS CPU scheduling?",
+        "category": "definition",
+        "answerable": true,
+        "gold_pages": [
+            23
+        ],
+        "reference_answer": "The convoy effect occurs when all short I/O-bound processes end up waiting in the ready queue behind one large CPU-bound process holding the CPU, causing lower CPU and I/O device utilization.",
+        "key_facts": [
+            [
+                "convoy effect"
+            ],
+            [
+                "one big process"
+            ],
+            [
+                "lower cpu and device utilization",
+                "cpu and device utilization"
+            ]
+        ]
+    },
+    {
+        "id": 5,
+        "question": "What is a race condition in process synchronization?",
+        "category": "definition",
+        "answerable": true,
+        "gold_pages": [
+            34
+        ],
+        "reference_answer": "A race condition is a situation where several processes access and manipulate the same data concurrently and the outcome of execution depends on the particular order in which the accesses take place.",
+        "key_facts": [
+            [
+                "race condition"
+            ],
+            [
+                "same data concurrently",
+                "manipulate the same data"
+            ],
+            [
+                "particular order"
+            ]
+        ]
+    },
+    {
+        "id": 6,
+        "question": "What is thrashing and how does it affect CPU utilization?",
+        "category": "definition",
+        "answerable": true,
+        "gold_pages": [
+            75
+        ],
+        "reference_answer": "Thrashing occurs when a process spends more time swapping pages between main memory and secondary storage due to frequent page faults than executing instructions, causing CPU utilization to drop to low or negligible levels.",
+        "key_facts": [
+            [
+                "more time paging than executing",
+                "shuttling pages",
+                "more time swapping"
+            ],
+            [
+                "frequent page faults",
+                "page fault and swapping"
+            ],
+            [
+                "low cpu utilization",
+                "reduced or negligible"
+            ]
+        ]
+    },
+    {
+        "id": 7,
+        "question": "What is spooling and why do printers require it?",
+        "category": "definition",
+        "answerable": true,
+        "gold_pages": [
+            94
+        ],
+        "reference_answer": "A spool is a buffer that holds output for a device like a printer that cannot accept interleaved data streams. The OS intercepts each application's output into a separate disk file and queues those files to print one at a time.",
+        "key_facts": [
+            [
+                "cannot accept interleaved data streams",
+                "interleaved data streams"
+            ],
+            [
+                "separate disk file",
+                "spool file"
+            ],
+            [
+                "one at a time",
+                "one job at a time"
+            ]
+        ]
+    },
+    {
+        "id": 8,
+        "question": "What is a logic bomb in operating system security?",
+        "category": "definition",
+        "answerable": true,
+        "gold_pages": [
+            101
+        ],
+        "reference_answer": "A logic bomb is a program threat in which software misbehaves only when particular criteria are met and otherwise functions normally.",
+        "key_facts": [
+            [
+                "logic bomb"
+            ],
+            [
+                "particular criteria are met",
+                "particular criteria"
+            ],
+            [
+                "functions normally"
+            ]
+        ]
+    },
+    {
+        "id": 9,
+        "question": "What are the necessary conditions for deadlock?",
+        "category": "multi_part",
+        "answerable": true,
+        "gold_pages": [
+            46
+        ],
+        "reference_answer": "Coffman (1971) identified four conditions that must hold simultaneously: Mutual Exclusion, Hold and Wait, No-Preemptive (No Preemption), and Circular Wait.",
+        "key_facts": [
+            [
+                "mutual exclusion"
+            ],
+            [
+                "hold and wait"
+            ],
+            [
+                "no preemption",
+                "no-preemptive",
+                "non-preemptive",
+                "no preemptive"
+            ],
+            [
+                "circular wait"
+            ]
+        ]
+    },
+    {
+        "id": 10,
+        "question": "What are the four general methods of handling deadlock?",
+        "category": "multi_part",
+        "answerable": true,
+        "gold_pages": [
+            48
+        ],
+        "reference_answer": "Deadlock Prevention, Deadlock Avoidance, Deadlock Detection and Recovery, and The Ostrich Approach (ignoring the deadlock problem altogether).",
+        "key_facts": [
+            [
+                "deadlock prevention"
+            ],
+            [
+                "deadlock avoidance"
+            ],
+            [
+                "deadlock detection"
+            ],
+            [
+                "ostrich approach",
+                "ignore the deadlock"
+            ]
+        ]
+    },
+    {
+        "id": 11,
+        "question": "What are the four major benefits of multithreaded programming?",
+        "category": "multi_part",
+        "answerable": true,
+        "gold_pages": [
+            28
+        ],
+        "reference_answer": "Responsiveness, Resource sharing, Economy (lower creation and context-switch overhead than processes), and Utilization of multiprocessor architectures.",
+        "key_facts": [
+            [
+                "responsiveness"
+            ],
+            [
+                "resource sharing"
+            ],
+            [
+                "economy"
+            ],
+            [
+                "multiprocessor architecture",
+                "multiprocessor architectures"
+            ]
+        ]
+    },
+    {
+        "id": 12,
+        "question": "What are the three requirements that a valid solution to the critical-section problem must satisfy?",
+        "category": "multi_part",
+        "answerable": true,
+        "gold_pages": [
+            36
+        ],
+        "reference_answer": "Mutual Exclusion, Progress, and Bounded Waiting.",
+        "key_facts": [
+            [
+                "mutual exclusion"
+            ],
+            [
+                "progress"
+            ],
+            [
+                "bounded waiting"
+            ]
+        ]
+    },
+    {
+        "id": 13,
+        "question": "What are the three issues that must be addressed when using resource preemption to recover from deadlock?",
+        "category": "multi_part",
+        "answerable": true,
+        "gold_pages": [
+            54
+        ],
+        "reference_answer": "Selecting a victim (based on cost factor), Rollback (rolling back the process to a safe state and restarting it), and Starvation (ensuring resources are not always preempted from the same process).",
+        "key_facts": [
+            [
+                "selecting a victim"
+            ],
+            [
+                "rollback",
+                "roll back"
+            ],
+            [
+                "starvation"
+            ]
+        ]
+    },
+    {
+        "id": 14,
+        "question": "What are the four partition selection policies for variable-size contiguous memory allocation?",
+        "category": "multi_part",
+        "answerable": true,
+        "gold_pages": [
+            59
+        ],
+        "reference_answer": "First-fit (first hole big enough), Next Fit (next hole big enough starting from the last allocated hole), Best-fit (smallest hole big enough), and Worst-fit (largest hole big enough).",
+        "key_facts": [
+            [
+                "first-fit",
+                "first fit"
+            ],
+            [
+                "next fit",
+                "next-fit"
+            ],
+            [
+                "best-fit",
+                "best fit"
+            ],
+            [
+                "worst-fit",
+                "worst fit"
+            ]
+        ]
+    },
+    {
+        "id": 15,
+        "question": "How does Round-Robin CPU scheduling work, and what happens if the time quantum is very large or very small?",
+        "category": "algorithm",
+        "answerable": true,
+        "gold_pages": [
+            25,
+            26
+        ],
+        "reference_answer": "Round-Robin keeps the ready queue as a FIFO circular queue and allocates the CPU to each process for up to one fixed time quantum (10–100 ms); if a process does not finish within the quantum, a timer interrupts it and moves it to the tail of the ready queue. A very large (infinite) quantum turns RR into FCFS, while a very small quantum behaves like processor sharing.",
+        "key_facts": [
+            [
+                "time quantum",
+                "time slice"
+            ],
+            [
+                "circular queue",
+                "fifo queue"
+            ],
+            [
+                "same as the fcfs",
+                "fcfs policy"
+            ],
+            [
+                "processor sharing"
+            ]
+        ]
+    },
+    {
+        "id": 16,
+        "question": "Explain how aging solves the starvation problem in priority scheduling.",
+        "category": "algorithm",
+        "answerable": true,
+        "gold_pages": [
+            25
+        ],
+        "reference_answer": "Priority scheduling can cause indefinite blocking (starvation) of low-priority processes. Aging solves this by gradually increasing the priority of processes that wait in the system for a long time (for example, decrementing priority by 1 every 15 minutes from 127 toward 0) so they eventually reach the highest priority and execute.",
+        "key_facts": [
+            [
+                "starvation",
+                "indefinite blocking",
+                "indefinite blockage"
+            ],
+            [
+                "aging"
+            ],
+            [
+                "gradually increasing the priority"
+            ]
+        ]
+    },
+    {
+        "id": 17,
+        "question": "What are the steps in the Banker's Safety Algorithm to check if a system is in a safe state?",
+        "category": "algorithm",
+        "answerable": true,
+        "gold_pages": [
+            51
+        ],
+        "reference_answer": "1. Initialize Work := Available and Finish[i] := false for all processes. 2. Find an index i with Finish[i] == false and Need_i <= Work; if none exists, go to step 4. 3. Set Work := Work + Allocation_i and Finish[i] := true, then repeat step 2. 4. If Finish[i] == true for all i, the system is in a safe state.",
+        "key_facts": [
+            [
+                "work and finish"
+            ],
+            [
+                "need"
+            ],
+            [
+                "allocation"
+            ],
+            [
+                "safe state"
+            ]
+        ]
+    },
+    {
+        "id": 18,
+        "question": "What are the steps an operating system follows to handle a page fault in demand paging?",
+        "category": "algorithm",
+        "answerable": true,
+        "gold_pages": [
+            70
+        ],
+        "reference_answer": "1. Check the process's internal table to verify if the memory reference is valid or invalid. 2. If invalid, terminate the process; if valid and not in memory, proceed to load it. 3. Find a free frame from the free-frame list. 4. Schedule a disk read to bring the desired page into the allocated frame. 5. Update the internal table and page table to mark the page as in memory. 6. Restart the interrupted instruction.",
+        "key_facts": [
+            [
+                "internal table"
+            ],
+            [
+                "free frame",
+                "free-frame"
+            ],
+            [
+                "disk operation",
+                "disk read"
+            ],
+            [
+                "restart the instruction"
+            ]
+        ]
+    },
+    {
+        "id": 19,
+        "question": "How does the Second-Chance page replacement algorithm work?",
+        "category": "algorithm",
+        "answerable": true,
+        "gold_pages": [
+            74
+        ],
+        "reference_answer": "Second-Chance is a FIFO replacement algorithm that checks each selected page's reference bit. If the bit is 0, the page is replaced; if the bit is 1, the page gets a second chance—its reference bit is cleared to 0, its arrival time is reset to the current time, and the algorithm moves on to the next FIFO page.",
+        "key_facts": [
+            [
+                "fifo replacement",
+                "fifo"
+            ],
+            [
+                "reference bit"
+            ],
+            [
+                "second chance",
+                "second-chance"
+            ],
+            [
+                "arrival time",
+                "bit is cleared"
+            ]
+        ]
+    },
+    {
+        "id": 20,
+        "question": "How does a Direct Memory Access (DMA) module transfer a block of data without continuous CPU intervention?",
+        "category": "algorithm",
+        "answerable": true,
+        "gold_pages": [
+            91
+        ],
+        "reference_answer": "The CPU sends the read/write command, I/O device address, starting memory address (to the address register), and word count (to the data count register) to the DMA module, then continues other work. The DMA module takes control of the system bus, transfers the entire block one word at a time directly between memory and the I/O device, and interrupts the CPU only once the full transfer completes.",
+        "key_facts": [
+            [
+                "address register"
+            ],
+            [
+                "data count register",
+                "word count register"
+            ],
+            [
+                "without going through the processor",
+                "directly to or from memory"
+            ],
+            [
+                "interrupt signal",
+                "interrupts cpu"
+            ]
+        ]
+    },
+    {
+        "id": 21,
+        "question": "What is the difference between a process and a thread?",
+        "category": "comparison",
+        "answerable": true,
+        "gold_pages": [
+            32
+        ],
+        "reference_answer": "Processes do not share memory space, require more resources, take more time to create, terminate, and switch between, execute slower, and require system calls for communication. Threads share memory and files, need fewer resources, create/terminate/switch faster, execute faster, and communicate easily without system calls.",
+        "key_facts": [
+            [
+                "share memory and files",
+                "cannot share the same memory"
+            ],
+            [
+                "less time to create",
+                "more time to create"
+            ],
+            [
+                "less time to switch",
+                "more time to switch"
+            ],
+            [
+                "system calls are not required",
+                "system calls are required"
+            ]
+        ]
+    },
+    {
+        "id": 22,
+        "question": "What is the difference between internal fragmentation and external fragmentation, and how is external fragmentation reduced?",
+        "category": "comparison",
+        "answerable": true,
+        "gold_pages": [
+            59
+        ],
+        "reference_answer": "Internal fragmentation is wasted memory inside an allocated partition because the allocated block is slightly larger than requested. External fragmentation occurs when enough total free memory exists to satisfy a request but it is not contiguous; it can be reduced by compaction (when dynamic execution-time relocation is supported).",
+        "key_facts": [
+            [
+                "not contiguous"
+            ],
+            [
+                "compaction"
+            ],
+            [
+                "within a partition",
+                "larger than requested memory"
+            ]
+        ]
+    },
+    {
+        "id": 23,
+        "question": "What is the difference between SCAN, C-SCAN, and LOOK disk scheduling algorithms?",
+        "category": "comparison",
+        "answerable": true,
+        "gold_pages": [
+            86,
+            87
+        ],
+        "reference_answer": "SCAN sweeps the disk arm from one end to the other servicing requests, then reverses and services on the return trip. C-SCAN services in one direction to the end and jumps immediately back to the beginning without servicing on the return trip for more uniform wait times. LOOK (and C-LOOK) reverse immediately after the final request in each direction instead of traveling all the way to the physical end of the disk.",
+        "key_facts": [
+            [
+                "scans back and forth",
+                "direction of head movement is reversed"
+            ],
+            [
+                "without servicing any requests",
+                "uniform wait time"
+            ],
+            [
+                "final request in each direction",
+                "without going all the way to the end"
+            ]
+        ]
+    },
+    {
+        "id": 24,
+        "question": "What is the difference between an interrupt and polling in I/O management?",
+        "category": "comparison",
+        "answerable": true,
+        "gold_pages": [
+            97
+        ],
+        "reference_answer": "An interrupt is a hardware mechanism where a device notifies the CPU via the interrupt-request line at any time and is serviced by an interrupt handler, disturbing the CPU only when needed. Polling is a protocol where the CPU repeatedly checks each device's command-ready bit at regular intervals and services the device itself, wasting CPU cycles.",
+        "key_facts": [
+            [
+                "hardware mechanism"
+            ],
+            [
+                "protocol"
+            ],
+            [
+                "interrupt request line",
+                "interrupt-request line"
+            ],
+            [
+                "command ready bit",
+                "command-ready bit"
+            ]
+        ]
+    },
+    {
+        "id": 25,
+        "question": "In the abstract view of system components diagram, which layer sits directly between system and application programs and computer hardware?",
+        "category": "diagram",
+        "answerable": true,
+        "gold_pages": [
+            3
+        ],
+        "reference_answer": "The Operating System layer sits directly between System and Application Programs (accessed by User 1, User 2, ..., User n) and Computer Hardware.",
+        "key_facts": [
+            [
+                "system and application programs"
+            ],
+            [
+                "operating system"
+            ],
+            [
+                "computer hardware"
+            ]
+        ]
+    },
+    {
+        "id": 26,
+        "question": "According to the process state diagram, which events cause a process to leave the running state and which states does it transition into?",
+        "category": "diagram",
+        "answerable": true,
+        "gold_pages": [
+            17
+        ],
+        "reference_answer": "From the running state: an interrupt moves the process back to ready, an I/O or event wait moves it to waiting, and exit moves it to terminated.",
+        "key_facts": [
+            [
+                "interrupt"
+            ],
+            [
+                "ready"
+            ],
+            [
+                "waiting",
+                "event wait"
+            ],
+            [
+                "terminated",
+                "exit"
+            ]
+        ]
+    },
+    {
+        "id": 27,
+        "question": "According to the storage-device hierarchy diagram, what is the order of storage levels from top to bottom?",
+        "category": "diagram",
+        "answerable": true,
+        "gold_pages": [
+            14
+        ],
+        "reference_answer": "From top to bottom: registers, cache, main memory, electronic disk, magnetic disk, optical disk, and magnetic tapes.",
+        "key_facts": [
+            [
+                "registers"
+            ],
+            [
+                "cache"
+            ],
+            [
+                "electronic disk"
+            ],
+            [
+                "magnetic tapes"
+            ]
+        ]
+    },
+    {
+        "id": 28,
+        "question": "In the paging hardware with TLB diagram, how does address translation differ on a TLB hit versus a TLB miss?",
+        "category": "diagram",
+        "answerable": true,
+        "gold_pages": [
+            62
+        ],
+        "reference_answer": "On a TLB hit, the page number p is found directly in the TLB and returns the frame number f immediately to combine with offset d (one memory access). On a TLB miss, p must index into the page table in main memory to obtain frame number f before combining with d (two memory accesses).",
+        "key_facts": [
+            [
+                "tlb hit"
+            ],
+            [
+                "one memory access"
+            ],
+            [
+                "tlb miss"
+            ],
+            [
+                "two memory accesses"
+            ]
+        ]
+    },
+    {
+        "id": 29,
+        "question": "How do I bake a chocolate cake?",
+        "category": "out_of_scope",
+        "answerable": false,
+        "gold_pages": [],
+        "reference_answer": ""
+    },
+    {
+        "id": 30,
+        "question": "Who won the FIFA World Cup in 2022?",
+        "category": "out_of_scope",
+        "answerable": false,
+        "gold_pages": [],
+        "reference_answer": ""
+    },
+    {
+        "id": 31,
+        "question": "What is the chemical equation for photosynthesis?",
+        "category": "out_of_scope",
+        "answerable": false,
+        "gold_pages": [],
+        "reference_answer": ""
+    },
+    {
+        "id": 32,
+        "question": "How do you tune a standard six-string acoustic guitar?",
+        "category": "out_of_scope",
+        "answerable": false,
+        "gold_pages": [],
+        "reference_answer": ""
+    },
+    {
+        "id": 33,
+        "question": "What are the best places to visit in Kyoto, Japan?",
+        "category": "out_of_scope",
+        "answerable": false,
+        "gold_pages": [],
+        "reference_answer": ""
+    },
+    {
+        "id": 34,
+        "question": "Explain the offside rule in football.",
+        "category": "out_of_scope",
+        "answerable": false,
+        "gold_pages": [],
+        "reference_answer": ""
+    },
+    {
+        "id": 35,
+        "question": "How is compound interest calculated on a home mortgage?",
+        "category": "out_of_scope",
+        "answerable": false,
+        "gold_pages": [],
+        "reference_answer": ""
+    },
+    {
+        "id": 36,
+        "question": "What causes the Northern Lights (aurora borealis)?",
+        "category": "out_of_scope",
+        "answerable": false,
+        "gold_pages": [],
+        "reference_answer": ""
+    },
+    {
+        "id": 37,
+        "question": "Explain TCP congestion control",
+        "category": "os_adjacent_absent",
+        "answerable": false,
+        "gold_pages": [],
+        "reference_answer": ""
+    },
+    {
+        "id": 38,
+        "question": "What is Belady's anomaly in FIFO page replacement?",
+        "category": "os_adjacent_absent",
+        "answerable": false,
+        "gold_pages": [],
+        "reference_answer": ""
+    },
+    {
+        "id": 39,
+        "question": "How does RAID 5 provide fault tolerance using distributed parity?",
+        "category": "os_adjacent_absent",
+        "answerable": false,
+        "gold_pages": [],
+        "reference_answer": ""
+    },
+    {
+        "id": 40,
+        "question": "How do Docker containers isolate processes using Linux cgroups and namespaces?",
+        "category": "os_adjacent_absent",
+        "answerable": false,
+        "gold_pages": [],
+        "reference_answer": ""
+    },
+    {
+        "id": 41,
+        "question": "What is SYSGEN?",
+        "category": "exact_term",
+        "answerable": true,
+        "gold_pages": [
+            10
+        ],
+        "reference_answer": "System Generation (SYSGEN) is the process and special program used to configure or generate an operating system for a specific computer site by determining its hardware configuration.",
+        "key_facts": [
+            [
+                "system generation"
+            ],
+            [
+                "specific computer site",
+                "specific configuration of the hardware"
+            ]
+        ]
+    },
+    {
+        "id": 42,
+        "question": "What is a PCB and what information does it store?",
+        "category": "exact_term",
+        "answerable": true,
+        "gold_pages": [
+            18
+        ],
+        "reference_answer": "A Process Control Block (PCB) is the repository of information associated with each process, including process state, program counter, CPU registers, CPU-scheduling information, memory-management information, accounting information, and I/O status information.",
+        "key_facts": [
+            [
+                "process state"
+            ],
+            [
+                "program counter"
+            ],
+            [
+                "cpu registers",
+                "registers"
+            ],
+            [
+                "cpu scheduling information",
+                "scheduling information"
+            ]
+        ]
+    },
+    {
+        "id": 43,
+        "question": "What do PTBR and PRLR do in paging?",
+        "category": "exact_term",
+        "answerable": true,
+        "gold_pages": [
+            61
+        ],
+        "reference_answer": "The Page Table Base Register (PTBR) points to the page table in main memory, and the Page-table length register (PRLR) indicates the size of the page table.",
+        "key_facts": [
+            [
+                "page table base register",
+                "ptbr"
+            ],
+            [
+                "points to the page table"
+            ],
+            [
+                "page table length register",
+                "prlr"
+            ],
+            [
+                "size of the page table"
+            ]
+        ]
+    },
+    {
+        "id": 44,
+        "question": "What is the difference between CLV and CAV in magnetic disks?",
+        "category": "exact_term",
+        "answerable": true,
+        "gold_pages": [
+            85
+        ],
+        "reference_answer": "In Constant Linear Velocity (CLV), the density of bits per track is uniform. In Constant Angular Velocity (CAV), used in hard disks, rotation speed stays constant while bit density decreases from inner tracks to outer tracks to keep data rate constant.",
+        "key_facts": [
+            [
+                "constant linear velocity",
+                "clv"
+            ],
+            [
+                "density of bits per track is uniform"
+            ],
+            [
+                "constant angular velocity",
+                "cav"
+            ],
+            [
+                "rotation speed can stay constant"
+            ]
+        ]
+    },
+    {
+        "id": 45,
+        "question": "What happens when two programs each wait forever for a resource the other one refuses to give up?",
+        "category": "paraphrased",
+        "answerable": true,
+        "gold_pages": [
+            45
+        ],
+        "reference_answer": "The system enters a deadlock state where each process is blocked waiting for a resource held by another process in the set, so none of the processes can run and all useful work stops.",
+        "key_facts": [
+            [
+                "deadlock"
+            ],
+            [
+                "waiting for a resource",
+                "waiting for an event"
+            ],
+            [
+                "none of the processes can run",
+                "useful work in the system stops"
+            ]
+        ]
+    },
+    {
+        "id": 46,
+        "question": "When the processor stops running one task and hands control to another, what work does the OS do in between and why does it slow things down?",
+        "category": "paraphrased",
+        "answerable": true,
+        "gold_pages": [
+            20
+        ],
+        "reference_answer": "During a context switch, the OS must save the state of the old process and load the saved state for the new process. Context-switch time is pure overhead because the system performs no useful work while switching.",
+        "key_facts": [
+            [
+                "context switch"
+            ],
+            [
+                "save the state"
+            ],
+            [
+                "load the saved state"
+            ],
+            [
+                "overhead",
+                "no useful work"
+            ]
+        ]
+    },
+    {
+        "id": 47,
+        "question": "Which kind of harmful software secretly steals your username and password so an attacker can sign into your machine?",
+        "category": "paraphrased",
+        "answerable": true,
+        "gold_pages": [
+            101
+        ],
+        "reference_answer": "A Trojan Horse captures user login credentials and stores them to transfer to a malicious user who can then log in and access system resources.",
+        "key_facts": [
+            [
+                "trojan horse"
+            ],
+            [
+                "login credentials"
+            ],
+            [
+                "malicious user"
+            ]
+        ]
+    },
+    {
+        "id": 48,
+        "question": "How can a program avoid wasting RAM on rarely executed error-handling code until the moment it actually runs?",
+        "category": "paraphrased",
+        "answerable": true,
+        "gold_pages": [
+            56
+        ],
+        "reference_answer": "With dynamic loading, a routine is not loaded into physical memory until it is called, so unused routines (such as rare error routines) are never loaded.",
+        "key_facts": [
+            [
+                "dynamic loading"
+            ],
+            [
+                "not loaded until it is called"
+            ],
+            [
+                "unused routine is never loaded"
+            ]
+        ]
+    }
+]
